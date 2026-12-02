@@ -23,5 +23,5 @@ directories:
       - path: addons/local-path-provisioner
         git:
           url: https://github.com/rancher/local-path-provisioner
-          ref: v0.0.37
+          ref: v0.0.38
         includePaths: ["deploy/local-path-storage.yaml"]
