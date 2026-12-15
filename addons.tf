@@ -76,7 +76,7 @@ locals {
   ])
 
   local_path_provisioner_path = "/var/mnt/local-path-provisioner"
-  local_path_helper_image     = "docker.io/library/busybox:1.38.0@sha256:a46257e06c82ad85242d0d38077d0a52d9896389ca60a1a59d3463db586e5fa4"
+  local_path_helper_image     = "docker.io/library/busybox:1.38.0@sha256:850f8d5ddea5167d5818f023fbbf809d9dcffc9d3c844e597e26b27b401ab7d5"
 
   local_path_provisioner_documents = [
     for d in split("\n---\n", file("${path.module}/deps/vendor/addons/local-path-provisioner/deploy/local-path-storage.yaml")) :
