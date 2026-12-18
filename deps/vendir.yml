@@ -12,7 +12,7 @@ directories:
       - path: addons/metrics-server
         githubRelease:
           slug: kubernetes-sigs/metrics-server
-          tag: v0.9.1
+          tag: v0.9.2
           disableAutoChecksumValidation: true
           assetNames: ["components.yaml"]
       - path: addons/kubelet-serving-cert-approver

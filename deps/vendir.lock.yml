@@ -6,8 +6,8 @@ directories:
       version: 1.20.5
     path: cilium
   - githubRelease:
-      tag: v0.9.1
-      url: https://api.github.com/repos/kubernetes-sigs/metrics-server/releases/427927438
+      tag: v0.9.2
+      url: https://api.github.com/repos/kubernetes-sigs/metrics-server/releases/488083207
     path: addons/metrics-server
   - git:
       commitTitle: 'release(v0.12.1): freeze image tags...'
